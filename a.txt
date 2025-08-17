@@ -1,2 +1,10 @@
+conflict resolved
+
+
+<<<<<<< HEAD
 done
+=======
+edit from test
+
+>>>>>>> test
 abc
